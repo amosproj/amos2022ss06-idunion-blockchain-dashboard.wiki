@@ -1,7 +1,6 @@
 # Welcome to the amos2022ss06-idunion-blockchain-dashboard wiki!
 **Table of Contents**
 - [Project Summary](#project-summary)
-- [Software Architecture](#software-architecture)
 - [Documentation](#documentation)
 
 ## Project Summary
