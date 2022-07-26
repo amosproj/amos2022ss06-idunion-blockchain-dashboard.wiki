@@ -20,8 +20,3 @@ The goal of the project is to develop a metrics engine and a dashboard for the I
     3. Supports user accounts and role definitions where
     4. Different roles get different default layouts Can register interest in events where
     5. Events correspond to metrics engine notifications Can display events
-
-## Software Architecture
-![Software_Architecture_High_level](https://user-images.githubusercontent.com/73983419/167786311-3a55dbe2-7d1b-4db6-bf9c-58bed1cf2179.jpg)
-
-The picture above describes the planned architecture on a high-level basis. More detailed architecture information can be found [here](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture.pdf).
