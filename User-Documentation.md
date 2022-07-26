@@ -159,7 +159,7 @@ Note that there are three different formats for the timestamps in the data struc
 
 ## Plug-ins
 
-For info on plug-ins see the plug-ins [readme](plugins/README.md)
+For info on plug-ins see the plug-ins [readme](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/create-documentation/indy-node-monitor/fetch-validator-status/plugins/README.md)
 
 ### Running against other Indy Networks
 
