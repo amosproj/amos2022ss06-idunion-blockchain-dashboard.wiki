@@ -1,1 +1,1 @@
-https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/create-documentation/Documentation/software-architecture.pdf
+[Architecture](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/create-documentation/Documentation/software-architecture.pdf)
