@@ -153,6 +153,9 @@ The suggestions above are only ideas. Precise meanings of the values should be i
 
 Note that there are three different formats for the timestamps in the data structure, and all appear to be UTC. Make sure to convert times into a single format during collection.
 
+### Convert local json file into prometheus format
+- Run command:  ./convert_json_to_prometheus.py $FILE_NAME
+- Add redirect "> ../../data/prometheus/node_data.prom" to the end if you want to save it to database
 
 ## Plug-ins
 
