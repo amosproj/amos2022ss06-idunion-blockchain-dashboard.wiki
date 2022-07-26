@@ -1,5 +1,6 @@
 # Idunion-blockchain-dashboard Setup
 If you are running locally, you must have `git`, `docker` and a bash terminal.
+
 Clone repository with: git clone https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard.git
 
 ## Python environment
