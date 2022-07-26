@@ -1,9 +1,4 @@
-# Welcome to the amos2022ss06-idunion-blockchain-dashboard wiki!
-**Table of Contents**
-- [Project Summary](#project-summary)
-- [Documentation](#documentation)
-
-## Project Summary
+## Welcome to the amos2022ss06-idunion-blockchain-dashboard wiki!
 
 In the interest of our industry partner the mission is to identify data of possible interest and display it in a dashboard. 
 By displaying the data in the dashboard it is easy and intuitive to get the impression of the network activity and ledger status. 
