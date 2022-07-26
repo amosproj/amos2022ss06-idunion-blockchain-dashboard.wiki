@@ -4,7 +4,7 @@ This folder contains a simple Python script that uses [indy-vdr](https://github.
 
 The call can only be made by an entity with a suitably authorized DID on the ledger. For example, on the Sovrin MainNet, only Stewards and some within the Sovrin Foundation has that access.
 
-The easiest way to use this now is to use the `./fetch_status_prometheus.py` script.
+The easiest way to use this now is to use the `./fetch_status.py` script.
 
 ## How To Run
 
@@ -63,42 +63,42 @@ cd amos2022ss06-idunion-blockchain-dashboard/indy-node-monitor/fetch-validator-s
 
 For a full list of script options run:
 ``` bash
-./fetch_status_prometheus.py -h
+./fetch_status.py -h
 ```
 
 To get the details for the known networks available for use with the `--net` option, run:
 ``` bash
-./fetch_status_prometheus.py --list-nets
+./fetch_status.py --list-nets
 ```
 
 To run the validator script, run the following command in your bash terminal from the `fetch-validator-status` folder in the `indy-node-monitor` clone:
 
 ``` bash
-./fetch_status_prometheus.py --net=<netId> --seed=<SEED>
+./fetch_status.py --net=<netId> --seed=<SEED>
 ```
 or
 ``` bash
-./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED>
+./fetch_status.py --genesis-url=<URL> --seed=<SEED>
 ```
 
 To get the details in Prometheus format run:
 ``` bash
-./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED> -p
+./fetch_status.py --genesis-url=<URL> --seed=<SEED> -p
 
 ```
 
 To just get a status summary for the nodes, run:
 ``` bash
-./fetch_status_prometheus.py --net=<netId> --seed=<SEED> --status
+./fetch_status.py --net=<netId> --seed=<SEED> --status
 ```
 or
 ``` bash
-./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED> --status
+./fetch_status.py --genesis-url=<URL> --seed=<SEED> --status
 ```
 
 To fetch data for a single node, or a particular set of nodes use the `--nodes` argument and provide a comma delimited list of node names (aliases);
 ``` bash
-./fetch_status_prometheus.py --net=<netId> --seed=<SEED> --status --nodes node1,node2
+./fetch_status.py --net=<netId> --seed=<SEED> --status --nodes node1,node2
 ```
 
 For the first test run using von-network:
@@ -109,21 +109,21 @@ For the first test run using von-network:
 If you are running locally, the full command is:
 
 ``` bash
-./fetch_status_prometheus.py --net=vn --seed=000000000000000000000000Trustee1
+./fetch_status.py --net=vn --seed=000000000000000000000000Trustee1
 ```
 or
 ``` bash
-./fetch_status_prometheus.py --genesis-url=http://localhost:9000/genesis --seed=000000000000000000000000Trustee1
+./fetch_status.py --genesis-url=http://localhost:9000/genesis --seed=000000000000000000000000Trustee1
 ```
 
 To perform an anonymous connection test when a privileged DID seed is not available, omit the `SEED` (`-a` is no longer needed to perform an anonymous connection):
 
 ``` bash
-./fetch_status_prometheus.py --net=<netId>
+./fetch_status.py --net=<netId>
 ```
 or
 ``` bash
-./fetch_status_prometheus.py --genesis-url=<URL>
+./fetch_status.py --genesis-url=<URL>
 ```
 
 If running in the browser, you will have to get the URL for the Genesis file (as described above) and replace the `localhost` URL above.
