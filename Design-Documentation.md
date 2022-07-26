@@ -1,1 +1,3 @@
-[Architecture](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/create-documentation/Documentation/software-architecture.pdf)
+![](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture-images/0001.jpg)
+![](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture-images/0002.jpg)
+![](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture-images/0003.jpg)![](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture-images/0004.jpg)![](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/Documentation/software-architecture-images/0005.jpg)
