@@ -7,7 +7,7 @@ Make sure to be in the python environment that has the requirements of [Indy-vdr
 ## Run the setup script 
 ```bash
 cd amos2022ss06-idunion-blockchain-dashboard/indy-node-monitor/fetch-validator-status
-bash setup_script.sh
+bash setup_script.sh -d -p
 ```
 
 ## Connect Grafana with Prometheus
