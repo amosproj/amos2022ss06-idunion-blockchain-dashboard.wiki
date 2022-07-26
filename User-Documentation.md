@@ -4,8 +4,6 @@ We use a Python script that uses [indy-vdr](https://github.com/hyperledger/indy-
 
 The call can only be made by an entity with a suitably authorized DID on the ledger. For example, on the Sovrin MainNet, only Stewards and some within the Sovrin Foundation has that access.
 
-The easiest way to use this now is to use the `./fetch_status.py` script.
-
 ## How To Run
 
 Here is guidance of how you can run the script to get validator info about any accessible Indy network. We'll start with a test on local network (using [von-network](https://github.com/bcgov/von-network)) and provide how this can be run on any Indy network, including Sovrin networks.
