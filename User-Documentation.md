@@ -10,12 +10,6 @@ The easiest way to use this now is to use the `./fetch_status.py` script.
 
 Here is guidance of how you can run the script to get validator info about any accessible Indy network. We'll start with a test on local network (using [von-network](https://github.com/bcgov/von-network)) and provide how this can be run on any Indy network, including Sovrin networks.
 
-### Prerequisites
-
-If you are running locally, you must have `git`, `docker` and a bash terminal.
-
-The rest of the steps assume you are in your bash terminal in a folder where GitHub repos can be cloned.
-
 ### Start VON Network
 
 To start a local Indy network to test with, we'll clone a VON Network, build it and start it using the following commands run in a bash terminal:
