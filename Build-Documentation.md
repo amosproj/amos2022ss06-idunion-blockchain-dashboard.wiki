@@ -4,11 +4,11 @@ If you are running locally, you must have `git`, `docker` and a bash terminal.
 Clone repository with: git clone https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard.git
 
 ## Python environment
-Make sure to be in the python environment that has the requirements of [Indy-vdr](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/indy-node-monitor/fetch-validator-status/install_indy-vdr.md) fulfilled.
+Make sure to be in the python environment that has the requirements of [Indy-vdr](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/main/src/fetch-validator-status/install_indy-vdr.md) fulfilled.
 
 ## Run the setup script 
 ```bash
-cd amos2022ss06-idunion-blockchain-dashboard/indy-node-monitor/fetch-validator-status
+cd amos2022ss06-idunion-blockchain-dashboard/src/fetch-validator-status
 bash setup_script.sh -d -p
 ```
 This will run docker image of prometheus and grafana and output in prometheus format, with the default network of "British Colombia testnet" and sample size of 
