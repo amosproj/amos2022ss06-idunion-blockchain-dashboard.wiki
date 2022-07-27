@@ -2,9 +2,9 @@
 
 In the interest of our industry partner the mission is to identify data of possible interest and display it in a dashboard. 
 By displaying the data in the dashboard it is easy and intuitive to get the impression of the network activity and ledger status. 
-Based on the displayed information the industry partner can optimize it´s businesses.
+Based on the displayed information the industry partner can optimize its businesses.
 
-The goal of the project is to develop a metrics engine and a dashboard for the IDunion blockchain.
+The goal of the project was to develop a metrics engine and a dashboard for the IDunion blockchain.
 1. The (UI-less) metrics engine
     1. Collects data from the test instances of the blockchain and computes predefined metrics (a.k.a. KPIs, key performance indicators)
     2. Allows for the registration of interest in these metrics and the provision of notifications if provided metric values match a defined (boolean) query
@@ -12,5 +12,7 @@ The goal of the project is to develop a metrics engine and a dashboard for the I
     1. Visualizes the metrics over time (using Grafana)
     2. Can be configured by a user to meet their needs
     3. Supports user accounts and role definitions where
-    4. Different roles get different default layouts Can register interest in events where
-    5. Events correspond to metrics engine notifications Can display events
+    4. Different roles get different default layouts
+    5. Can register interest in events where
+    6. Events correspond to metrics engine notifications 
+    7. Can display events
