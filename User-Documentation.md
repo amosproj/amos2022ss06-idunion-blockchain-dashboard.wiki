@@ -15,6 +15,12 @@ This will run docker image of prometheus and grafana and output in prometheus fo
 120 (1 sample every minute). The node exporter is running by default but will
 display the node metrics in the port 9100 only when the prometheus flag (-p) is passed 
 
+```bash
+cd amos2022ss06-idunion-blockchain-dashboard/src/fetch-validator-status
+bash setup_script.sh -h
+```
+
+
 ## Connect Grafana with Prometheus
 
 - Open Grafana via UI: http://localhost:3000
