@@ -1,12 +1,20 @@
 # Fetch Validator Status
 
-We use a Python script that uses [indy-vdr](https://github.com/hyperledger/indy-vdr) to execute a "validator-info" call to an Indy network. The validator info transaction script returns a great deal of information about the accessed ledger. An example of the JSON data returned by the call for an individual node is provided [below](#example-validator-info).
+This folder contains a simple Python script that uses [indy-vdr](https://github.com/hyperledger/indy-vdr) to execute a "validator-info" call to an Indy network. The validator info transaction script returns a great deal of information about the accessed ledger. An example of the JSON data returned by the call for an individual node is provided [below](#example-validator-info).
 
 The call can only be made by an entity with a suitably authorized DID on the ledger. For example, on the Sovrin MainNet, only Stewards and some within the Sovrin Foundation has that access.
+
+The easiest way to use this now is to use the `./fetch_status_prometheus.py` script.
 
 ## How To Run
 
 Here is guidance of how you can run the script to get validator info about any accessible Indy network. We'll start with a test on local network (using [von-network](https://github.com/bcgov/von-network)) and provide how this can be run on any Indy network, including Sovrin networks.
+
+### Prerequisites
+
+If you are running locally, you must have `git`, `docker` and a bash terminal.
+
+The rest of the steps assume you are in your bash terminal in a folder where GitHub repos can be cloned.
 
 ### Start VON Network
 
@@ -55,42 +63,42 @@ cd amos2022ss06-idunion-blockchain-dashboard/src/fetch-validator-status
 
 For a full list of script options run:
 ``` bash
-./fetch_status.py -h
+./fetch_status_prometheus.py -h
 ```
 
 To get the details for the known networks available for use with the `--net` option, run:
 ``` bash
-./fetch_status.py --list-nets
+./fetch_status_prometheus.py --list-nets
 ```
 
 To run the validator script, run the following command in your bash terminal from the `fetch-validator-status` folder in the `indy-node-monitor` clone:
 
 ``` bash
-./fetch_status.py --net=<netId> --seed=<SEED>
+./fetch_status_prometheus.py --net=<netId> --seed=<SEED>
 ```
 or
 ``` bash
-./fetch_status.py --genesis-url=<URL> --seed=<SEED>
+./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED>
 ```
 
 To get the details in Prometheus format run:
 ``` bash
-./fetch_status.py --genesis-url=<URL> --seed=<SEED> -p
+./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED> -p
 
 ```
 
 To just get a status summary for the nodes, run:
 ``` bash
-./fetch_status.py --net=<netId> --seed=<SEED> --status
+./fetch_status_prometheus.py --net=<netId> --seed=<SEED> --status
 ```
 or
 ``` bash
-./fetch_status.py --genesis-url=<URL> --seed=<SEED> --status
+./fetch_status_prometheus.py --genesis-url=<URL> --seed=<SEED> --status
 ```
 
 To fetch data for a single node, or a particular set of nodes use the `--nodes` argument and provide a comma delimited list of node names (aliases);
 ``` bash
-./fetch_status.py --net=<netId> --seed=<SEED> --status --nodes node1,node2
+./fetch_status_prometheus.py --net=<netId> --seed=<SEED> --status --nodes node1,node2
 ```
 
 For the first test run using von-network:
@@ -101,21 +109,21 @@ For the first test run using von-network:
 If you are running locally, the full command is:
 
 ``` bash
-./fetch_status.py --net=vn --seed=000000000000000000000000Trustee1
+./fetch_status_prometheus.py --net=vn --seed=000000000000000000000000Trustee1
 ```
 or
 ``` bash
-./fetch_status.py --genesis-url=http://localhost:9000/genesis --seed=000000000000000000000000Trustee1
+./fetch_status_prometheus.py --genesis-url=http://localhost:9000/genesis --seed=000000000000000000000000Trustee1
 ```
 
 To perform an anonymous connection test when a privileged DID seed is not available, omit the `SEED` (`-a` is no longer needed to perform an anonymous connection):
 
 ``` bash
-./fetch_status.py --net=<netId>
+./fetch_status_prometheus.py --net=<netId>
 ```
 or
 ``` bash
-./fetch_status.py --genesis-url=<URL>
+./fetch_status_prometheus.py --genesis-url=<URL>
 ```
 
 If running in the browser, you will have to get the URL for the Genesis file (as described above) and replace the `localhost` URL above.
@@ -145,13 +153,10 @@ The suggestions above are only ideas. Precise meanings of the values should be i
 
 Note that there are three different formats for the timestamps in the data structure, and all appear to be UTC. Make sure to convert times into a single format during collection.
 
-### Convert local json file into prometheus format
-- Run command:  ./convert_json_to_prometheus.py $FILE_NAME
-- Add redirect "> ../../data/prometheus/node_data.prom" to the end if you want to save it to database
 
 ## Plug-ins
 
-For info on plug-ins see the plug-ins [readme](https://github.com/amosproj/amos2022ss06-idunion-blockchain-dashboard/blob/create-documentation/indy-node-monitor/fetch-validator-status/plugins/README.md)
+For info on plug-ins see the plug-ins [readme](plugins/README.md)
 
 ### Running against other Indy Networks
 
